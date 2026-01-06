@@ -2,6 +2,10 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\CourseController; // Увери се, че това е тук
+use App\Http\Controllers\InstructorController;
+use App\Http\Controllers\OrganizationController;
+use App\Http\Controllers\LocationController;
+use App\Http\Controllers\UserController;
 // use App\Http\Controllers\ProfileController; // Това НЕ ни трябва при Livewire Breeze
 
 /*
